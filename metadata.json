@@ -1,0 +1,5 @@
+{
+  "name": "Legal Literacy Portal",
+  "description": "An AI-powered web platform to help users understand legal documents, detect fraud, and access legal information. It features document summarization, fraud detection, a will generator, and a legal rights educational section.",
+  "requestFramePermissions": []
+}
